@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b0d17" />
+  <meta name="description" content="NUNMATHI — an AI-powered learning and assessment platform for students and educators." />
+  <title>NUNMATHI</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/static/css/fonts.css" />
+  <link rel="stylesheet" href="/static/css/app.css" />
+</head>
+<body>
+  <div id="app" class="app-root">
+    <div class="boot-splash" role="status" aria-live="polite">
+      <div class="boot-logo" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="56" height="56">
+          <rect width="64" height="64" rx="16" fill="#141828"/>
+          <path d="M18 46V18.5l28 27V18" fill="none" stroke="#7c6bff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="46" cy="18" r="3.4" fill="#fbbf24"/>
+        </svg>
+      </div>
+      <div class="boot-name">NUNMATHI</div>
+      <div class="boot-bar"><span></span></div>
+      <div class="boot-text">Waking up your learning workspace…</div>
+    </div>
+  </div>
+  <div id="toasts" class="toast-stack" aria-live="polite" aria-atomic="false"></div>
+  <div id="modal-root"></div>
+  <noscript>
+    <div style="padding:40px;text-align:center;color:#e8eaf6;font-family:sans-serif">
+      NUNMATHI needs JavaScript enabled to run. Please enable JavaScript and reload the page.
+    </div>
+  </noscript>
+  <script type="module" src="/static/js/main.js"></script>
+</body>
+</html>
